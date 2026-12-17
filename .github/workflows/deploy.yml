@@ -32,7 +32,8 @@ jobs:
 
       - name: Build
         run: npm run build
-
+      - name: Create homepage
+        run: cp "dist/my life manager.html" dist/index.html
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

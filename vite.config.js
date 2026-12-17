@@ -6,7 +6,7 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
-        index: resolve(__dirname, 'my life manager.html'),
+        index: resolve(import.meta.dirname, 'my life manager.html'),
       },
     },
   },
