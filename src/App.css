@@ -1,0 +1,281 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f5fa;
+  color: #20243a;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 250px;
+  background: #171a2e;
+  color: white;
+  padding: 30px 20px;
+}
+
+.sidebar h2 {
+  margin-bottom: 40px;
+  font-size: 23px;
+}
+
+.menu-title {
+  color: #9296ae;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.sidebar button {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 8px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: #c6c9d8;
+  text-align: left;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.sidebar button:hover,
+.sidebar button.active {
+  background: #6558e8;
+  color: white;
+}
+
+.main {
+  flex: 1;
+  padding: 35px;
+  min-width: 0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+header p {
+  color: #85899d;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+header h1 {
+  font-size: 28px;
+}
+
+.profile {
+  background: white;
+  padding: 12px;
+  border-radius: 50%;
+}
+
+.welcome {
+  background: linear-gradient(120deg, #6558e8, #9385ff);
+  color: white;
+  padding: 35px;
+  border-radius: 18px;
+  margin-bottom: 30px;
+}
+
+.welcome h2 {
+  margin-bottom: 12px;
+}
+
+.welcome p {
+  color: #eeeeff;
+  line-height: 1.6;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.04);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card span {
+  font-size: 30px;
+}
+
+.card h3 {
+  margin: 18px 0 8px;
+}
+
+.card p {
+  color: #85899d;
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .main {
+    padding: 20px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}.task-summary,
+.task-list {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.task-summary h2 {
+  margin: 12px 0;
+  color: #6558e8;
+}
+
+.task-summary progress {
+  width: 100%;
+  height: 12px;
+  accent-color: #6558e8;
+}
+
+.task-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.task-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 9px;
+}
+
+.task-form button {
+  background: #6558e8;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px solid #eee;
+  gap: 10px;
+}
+
+.task label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.task label input {
+  accent-color: #6558e8;
+}
+
+.task .done {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.task > button {
+  background: #fff0f0;
+  color: #e34b4b;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+@media (max-width: 500px) {
+  .task-form {
+    flex-direction: column;
+  }
+}.goal {
+  background: white;
+  padding: 22px;
+  border-radius: 13px;
+  margin-bottom: 15px;
+  border: 1px solid #eee;
+}
+
+.goal-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.goal-heading h3 {
+  font-size: 16px;
+}
+
+.goal p {
+  color: #85899d;
+  font-size: 13px;
+  margin: 10px 0;
+}
+
+.goal input[type="range"] {
+  width: 100%;
+  accent-color: #6558e8;
+  cursor: pointer;
+}
+
+.goal progress {
+  width: 100%;
+  height: 9px;
+  accent-color: #6558e8;
+}
+
+.goal button {
+  background: #fff0f0;
+  color: #e34b4b;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 7px;
+  cursor: pointer;
+}
